@@ -9,7 +9,7 @@ on:
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
   RESOURCE-GROUP: rg-gha-test-01
-  LOCATION: Australia East
+  LOCATION: australiaeast
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 35e90e04-f7c5-4cfc-aca6-69278f671372
   WEBAPP-NAME: app-eshop-test-01
